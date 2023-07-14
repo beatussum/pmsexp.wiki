@@ -1,5 +1,7 @@
 # Building manually
 
+Before continuing, please see [this wiki page](https://github.com/beatussum/pmsexp/wiki/Set-up-the-build-environment).
+
 ## GNU/Linux
 
 1. First, you need to clone the repository where you want.
