@@ -1,4 +1,4 @@
-# <img src="share/icons/com.github.PMSExp.png" width="64" height="64"/> PMSExp
+# <img src="https://github.com/beatussum/pmsexp/blob/develop/share/icons/com.github.PMSExp.png" width="64" height="64"/> PMSExp
 
 ## What is PMSExp?
 
@@ -26,7 +26,3 @@ At the end of my project, I had to test the validity of my system (did it follow
 Eventually, finding the project interesting, I decided to continue its development on a standalone basis.
 
 I'm now realizing that it took me a lot of lines to explain the simple and sad truth: the name of this project really doesn't make any sense…
-
-## Licenses
-
-As explained above, the code of this software is licensed under GPL-3 or any later version. Details of the rights applying to the various third-party files are described in the [copyright](copyright) file in [the Debian `debian/copyright` file format](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/).
