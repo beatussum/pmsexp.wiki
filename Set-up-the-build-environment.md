@@ -16,6 +16,8 @@ If the built-in _QCustomPlot_ is used, the following dependencies have to be add
 
 Otherwise, _QCustomPlot_ has to be directly installed.
 
+Moreover, [_ImageMagick_](https://imagemagick.org/) is needed for **build** (only) in order to generate some PNG and ICO files from their corresponding SVG file.
+
 # Installing the depedencies
 
 ## Windows
@@ -26,6 +28,7 @@ Install the following programs:
 - [_Git_](https://git-scm.com/downloads) for getting the sources;
 - [_OpenCV_](https://opencv.org/releases/);
 - [_Qt_](https://www.qt.io/download-open-source);
+- [_ImageMagick_](https://imagemagick.org/script/download.php);
 - [_WiX Toolset_](https://wixtoolset.org/docs/intro/) only necessary for packaging.
 
 During the installation of _OpenCV_ and _Qt_, please take care of their respective installation path: they will be used later.
