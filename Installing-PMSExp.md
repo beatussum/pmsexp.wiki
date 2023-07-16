@@ -73,5 +73,5 @@ msbuild --property:Configuration="Release" PMSExp.sln
 6. If you want to package **PMSExp**, type:
 
 ```bat
-cpack -G WIX -C PMSExp
+cpack -G WIX PMSExp
 ```
