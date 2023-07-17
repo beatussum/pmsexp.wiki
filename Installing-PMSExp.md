@@ -1,3 +1,9 @@
+# Installing directly
+
+## Windows
+
+See [the release page](https://github.com/beatussum/pmsexp/releases/), download the latest _PMSExp-**\<version\>**-win64-**\<locale\>**.msi_ and run the downloaded file like a classic _Windows_ installer.
+
 # Building manually
 
 Before continuing, please see [this wiki page](https://github.com/beatussum/pmsexp/wiki/Set-up-the-build-environment).
