@@ -1,6 +1,6 @@
 # What is PMSExp?
 
-[**PMSExp**](https://github.com/beatussum/pmsexp/) is free software (licensed under GPL-3 or any later version) allowing to automate video pointing of an object.
+[**PMSExp**](https://github.com/beatussum/pmsexp/) is a free software (licensed under GPL-3 or any later version) allowing to automate video pointing of an object.
 
 In particular, it allows to recover the follwing informations:
 - the heading of the object (the front of the object being determined by its shape) over time;
@@ -25,6 +25,14 @@ Eventually, finding the project interesting, I decided to continue its developme
 
 I'm now realizing that it took me a lot of lines to explain the simple and sad truth: the name of this project really doesn't make any sense…
 
+# How to use PMSExp?
+
+Please read [the corresponding file](https://github.com/beatussum/pmsexp/blob/develop/share/doc/UserGuide.md).
+
 # Licenses
 
 As explained above, the code of this software is licensed under GPL-3 or any later version. Details of the rights applying to the various third-party files are described in the [copyright](https://github.com/beatussum/pmsexp/blob/develop/copyright) file in [the Debian `debian/copyright` file format](https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/).
+
+# Installing and building
+
+Please, see [the corresponding wiki page](https://github.com/beatussum/pmsexp/wiki/Installing-PMSExp).
